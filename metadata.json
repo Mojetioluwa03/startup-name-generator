@@ -1,0 +1,5 @@
+{
+  "name": "Startup Name Generator",
+  "description": "An AI-powered application that generates creative startup names and taglines based on a user-provided industry.",
+  "requestFramePermissions": []
+}
